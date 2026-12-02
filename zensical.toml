@@ -2,7 +2,7 @@
 site_name = "TestPolyFile"
 site_url = "https://richelbilderbeek.github.io/TestPolyFile/"
 repo_url = "https://github.com/richelbilderbeek/TestPolyFile"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
